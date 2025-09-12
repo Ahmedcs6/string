@@ -1,7 +1,4 @@
-#include <cstring>
 #include <iostream>
-#include <type_traits>
-#include <vector>
 #define _Timer
 #define _AllocationTracing
 #include "bench.h"
@@ -9,8 +6,8 @@
 int main()
 {
     Timer timer;
-    string f = "Ahmed";
-    string l = " Mahmoud";
-    string full = f + l;
+    cu::string f = "Ahmed";
+    cu::string l = " Mahmoud";
+    cu::string full = f + l;
     std::cout << full << std::endl;
 }
