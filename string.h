@@ -227,7 +227,8 @@ namespace cu
                 if(size >= _capacity)this->reserve(2 * size + 1);
                 MEMSET(_data + _size, post, size - _size);
             }
-            _data[_size = size] = '\0';
+            _size = size;
+            _data[_size] = '\0';
         }
         constexpr bool empty() const noexcept {return _size == 0;}
         [[nodiscard]]char front() const noexcept {return _data[0];}
